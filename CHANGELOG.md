@@ -6,7 +6,7 @@ All notable changes are documented here. The format is based on [Keep a Changelo
 
 ### Added
 
-- The CI runs the tests on PHP 8.6
+- The CI runs the tests on PHP 8.5 and 8.6
 
 ### Changed
 
